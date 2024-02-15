@@ -1,5 +1,7 @@
 # Configuration
-Configuration is handled in one of two places - the registry or a TOML file. Currently, the registry has precedence, but if there is no configuration in the registry, the TOML file is used. Registry entry files and a TOML file with the defaults are provided. For technical reasons, the TOML file is not used to configure the state of the hooks, and will be non-configurable and set to enabled. The default list of processes is not hardcoded, and the injector will not run if there is no usable configuration from either source.
+Configuration is handled in one of two places - the registry or a TOML file. Currently, the registry has precedence, but if there is no configuration in the registry, the TOML file is used. Registry entry files and a TOML file with the defaults are provided. For technical reasons, the TOML file is not used to configure the state of the hooks, and will be non-configurable and set to enabled. The default list of processes is not hardcoded, and the injector will not run if there is no usable configuration from either source.  
+
+The hook state options will take effect immediately while the DLL is injected. Changes to the other options will not take effect until the injector is restarted.
 
 ## Locations
 - `HKEY_LOCAL_MACHINE\SOFTWARE\Moo\NoBlockInput` (64-bit injector/DLL)
