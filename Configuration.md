@@ -13,8 +13,8 @@ The hook state options will take effect immediately while the DLL is injected. C
 | Enable the `BlockInput` hook | `BlockInputHookEnabled` / `REG_DWORD` | N/A | `1` | `0` to disable the hook; all other values to enable it |
 | Enable the `SendInput` hook | `SendInputHookEnabled` / `REG_DWORD` | N/A | `1` | `0` to disable the hook; all other values to enable it |
 | Names of the processes to inject into | `Processes` / `REG_MULTI_SZ` | `processes` / `Array` | (see below) | |
-| Name of the ETW trace | `TraceName` / `REG_SZ` | `trace_name` / `String` | (see note) | If empty, defaults to `NoBlockInput` for x64 and `NoBlockInput_x86` for x86 |
-| Name of the hook DLL | `HookDllName` / `REG_SZ` | `hook_dll_name` / `String` | (see note) | If empty, defaults to the base name of the injector with the `.dll` extension instead of `.exe` |
+| Name of the ETW trace | `TraceName` / `REG_SZ` | `trace_name` / `String` | (see note) | If empty, defaults to `NoBlockInput` for x64 and `NoBlockInput_x86` for x86. It is not recommended to change this unless you have some very special need and my be removed in the future |
+| Name of the hook DLL | `HookDllName` / `REG_SZ` | `hook_dll_name` / `String` | (see note) | If empty, defaults to the base name of the injector with the `.dll` extension instead of `.exe`. It is not recommended to change this unless you have some very special need and my be removed in the future |
 
 ### Current default processes
 - x64: `ScreenConnect.WindowsClient.exe`
