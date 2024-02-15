@@ -1,0 +1,19 @@
+# Configuration
+Configuration is handled in one of two places - the registry or a TOML file. Currently, the registry has precedence, but if there is no configuration in the registry, the TOML file is used. Registry entry files and a TOML file with the defaults are provided. For technical reasons, the TOML file is not used to configure the state of the hooks, and will be non-configurable and set to enabled. The default list of processes is not hardcoded, and the injector will not run if there is no usable configuration from either source.
+
+## Locations
+- `HKEY_LOCAL_MACHINE\SOFTWARE\Moo\NoBlockInput` (64-bit injector/DLL)
+- `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Moo\NoBlockInput` (32-bit injector/DLL)
+- `injector.toml` in the same directory as the injector
+## Options
+| Configuration option | Registry value name/type | TOML value name/type | Default | Note |
+| :--- | :--- | :--- | :--- | :--- |
+| Enable the `BlockInput` hook | `BlockInputHookEnabled` / `REG_DWORD` | N/A | `1` | `0` to disable the hook; all other values to enable it |
+| Enable the `SendInput` hook | `SendInputHookEnabled` / `REG_DWORD` | N/A | `1` | `0` to disable the hook; all other values to enable it |
+| Names of the processes to inject into | `Processes` / `REG_MULTI_SZ` | `processes` / `Array` | (see below) | |
+| Name of the ETW trace | `TraceName` / `REG_SZ` | `trace_name` / `String` | (see note) | If empty, defaults to `NoBlockInput` for x64 and `NoBlockInput_x86` for x86 |
+| Name of the hook DLL | `HookDllName` / `REG_SZ` | `hook_dll_name` / `String` | (see note) | If empty, defaults to the base name of the injector with the `.dll` extension instead of `.exe` |
+
+### Current default processes
+- x64: `ScreenConnect.WindowsClient.exe`
+- x86: `rfusclient.exe`, `Supremo.exe`, `AnyDesk.exe`
