@@ -1,6 +1,7 @@
 # Configuration
-Configuration is handled in one of two places - the registry or a TOML file. Currently, the registry has precedence, but if there is no configuration in the registry, the TOML file is used. Registry entry files and a TOML file with the defaults are provided. For technical reasons, the TOML file is not used to configure the state of the hooks, and will be non-configurable and set to enabled. The default list of processes is not hardcoded, and the injector will not run if there is no usable configuration from either source.\
-TOML configuration may be deprecated in the future.
+Configuration is handled in one of two places - the registry or a TOML file. Currently, the registry has precedence, but if there is no configuration in the registry, the TOML file is used. Registry entry files and a TOML file with the defaults are provided.\
+The TOML file cannot used to configure the state of the hooks, and will be non-configurable and set to enabled. The default list of processes is not hardcoded, and the injector will not run if there is no usable configuration from either source. If there is no registry configuration and `log_directory` is specified in the TOML configuration, log files will be kept for the injector only.\
+*Note*: TOML configuration may be deprecated in the future.
 
 The hook state options will take effect immediately while the DLL is injected. Changes to the other options will not take effect until the injector is restarted.\
 ***Very important***: if input is already blocked, it cannot be unblocked. However, once the responsible program releases the block, it can be prevented from blocking input again. Terminating the responsible process or pressing Ctrl-Alt-Del are ways to release the block if needed.
