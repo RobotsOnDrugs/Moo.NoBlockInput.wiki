@@ -1,7 +1,7 @@
 # Compatibility
 |Software name|Status|Bitness|Notes|
 |:---|:---|:---|:---|
-|AweSun|:grey_question:|:grey_question:|Not fully tested, but probably works.|
+|AweSun|:heavy_check_mark:|64||
 |AnyDesk|:heavy_check_mark:|32||
 |Chrome Remote Desktop|:grey_question:|:grey_question:|Requires Google accounts on both sides and is rarely used by scammers.|
 |QuickAssist|:x:|64|See below|
