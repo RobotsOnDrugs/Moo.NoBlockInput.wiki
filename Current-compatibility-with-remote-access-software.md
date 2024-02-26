@@ -6,9 +6,9 @@
 |Chrome Remote Desktop|:grey_question:|:grey_question:|Requires Google accounts on both sides and is rarely used by scammers.|
 |QuickAssist|:x:|64|See below|
 |Remote Utilities|:grey_question:|:grey_question:|Blocking input should work; blocking sending input hasn't been tested yet.|
-|SupRemo|:heavy_check_mark:|32 :grey_question:|May be unable to eject the hook in edge cases|
+|SupRemo|:heavy_check_mark:|32 :grey_question:|May be unable to eject the hook in edge cases. Fix available in upcoming 0.7.1.|
 |TeamViewer|:grey_question:|64 :grey_question:||
-|UltraViewer|:heavy_check_mark:|32||
+|UltraViewer|:heavy_check_mark:|32|Fix available in upcoming 0.7.1.|
 |More to be filled in...||||
 
 ### Quick Assist workaround
