@@ -1,15 +1,15 @@
 # Compatibility
 |Software name|Status|Bitness|Notes|
 |:---|:---|:---|:---|
-|Alpemix|:grey_question:|32 :grey_question:|The black screen seems to still block input, but other programs can use SendInput().|
+|Alpemix|:large_blue_circle:|32|Input is still blocked with the privacy screen, but remote input is blocked.|
 |AweSun|:heavy_check_mark:|64||
 |AnyDesk|:heavy_check_mark:|32||
 |Chrome Remote Desktop|:grey_question:|:grey_question:|Requires Google accounts on both sides and is rarely used by scammers.|
 |ConnectWise ScreenConnect|:heavy_check_mark:|64||
-|QuickAssist|:x:|64|See below|
+|QuickAssist|:x:|64|Unlikely to be supported any time soon if at all. It uses Edge webview processes which are spawned with extra protection and cannot be hooked. See below for a workaround.|
 |Remote Utilities|:grey_question:|:grey_question:|Blocking input should work; blocking sending input hasn't been tested yet.|
-|SupRemo|:heavy_check_mark:|32 :grey_question:|May be unable to eject the hook in edge cases. Fix available in upcoming 0.7.1.|
-|TeamViewer|:grey_question:|64 :grey_question:||
+|SupRemo|:heavy_check_mark:|32|May be unable to eject the hook in edge cases. Fix available in upcoming 0.7.1.|
+|TeamViewer|:large_blue_circle:|64|Input is still blocked with the privacy screen, but remote input is blocked.|
 |UltraViewer|:heavy_check_mark:|32|Fix available in upcoming 0.7.1.|
 |More to be filled in...||||
 
