@@ -7,7 +7,7 @@
 |Chrome Remote Desktop|:grey_question:|:grey_question:|Requires Google accounts on both sides and is rarely used by scammers.|
 |ConnectWise ScreenConnect|:heavy_check_mark:|64||
 |QuickAssist|:x:|64|Unlikely to be supported any time soon if at all. It uses Edge webview processes which are spawned with extra protection and cannot be hooked. See below for a workaround.|
-|Remote Utilities|:grey_question:|:grey_question:|Blocking input should work; blocking sending input hasn't been tested yet.|
+|Remote Utilities|:heavy_check_mark:|32|The privacy screen does not block input, it does make it impossible to see what you're doing.|
 |SupRemo|:heavy_check_mark:|32|May be unable to eject the hook in edge cases. Fix available in upcoming 0.7.1.|
 |TeamViewer|:large_blue_circle:|64|Input is still blocked with the privacy screen, but remote input is blocked.|
 |UltraViewer|:heavy_check_mark:|32|Fix available in upcoming 0.7.1.|
