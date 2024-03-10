@@ -23,7 +23,7 @@ Note: comment in [issue #9](https://github.com/RobotsOnDrugs/Moo.NoBlockInput/is
 |GoToMeeting|:grey_question:|:grey_question:||
 |GoToMyPC|:grey_question:|:grey_question:||
 |HopToDesk|:grey_question:|:grey_question:||
-|IperiusRemote|:heavy_exclamation_mark:|32, 64|Does not support blocking input or blanking the screen. SendInput is successfully blocked, but the injector crashes on exit, leaving Iperius hooked. See [issue #12](https://github.com/RobotsOnDrugs/Moo.NoBlockInput/issues/12).|
+|IperiusRemote|:heavy_check_mark:|32, 64|Iperius does not support blocking input or blanking the screen.|
 |ISLOnline|:grey_question:|:grey_question:||
 |JumpDesktop|:grey_question:|:grey_question:||
 |LiteManager|:grey_question:|:grey_question:||
