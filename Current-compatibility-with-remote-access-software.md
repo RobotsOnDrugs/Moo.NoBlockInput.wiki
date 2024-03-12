@@ -23,7 +23,7 @@ Note: comment in [issue #9](https://github.com/RobotsOnDrugs/Moo.NoBlockInput/is
 |GoToMeeting|:grey_question:|:grey_question:||
 |GoToMyPC|:grey_question:|:grey_question:||
 |HopToDesk|:grey_question:|:grey_question:||
-|IperiusRemote|:heavy_check_mark:|32, 64|Iperius does not support blocking input or blanking the screen.|
+|IperiusRemote|:heavy_check_mark:|32, 64|Iperius cannot block input or blank the screen.|
 |ISLOnline|:grey_question:|:grey_question:||
 |JumpDesktop|:grey_question:|:grey_question:||
 |LiteManager|:grey_question:|:grey_question:||
