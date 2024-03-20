@@ -2,7 +2,7 @@
 Note: comment in [issue #9](https://github.com/RobotsOnDrugs/Moo.NoBlockInput/issues/9) if there is a specific program you would like to have tested or if you encounter issues with a specific program.
 |Software name|Status|Bitness|Notes|
 |:---|:---|:---|:---|
-|AeroAdmin|:grey_question:|:grey_question:||
+|AeroAdmin|:heavy_check_mark:|32|Keyboard/mouse input blocking is not supported. Blocking SendInput is known to work.|
 |Alpemix|:large_blue_circle:|32|Input is still blocked with the privacy screen, but remote input can be blocked. However, the part of the screen that is shared can be limited, resulting in much annoyance for the scammer.|
 |AmmyyAdmin|:grey_question:|:grey_question:||
 |AnyplaceControl|:grey_question:|:grey_question:||
