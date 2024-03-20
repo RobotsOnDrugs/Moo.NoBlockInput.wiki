@@ -2,11 +2,11 @@
 Note: comment in [issue #9](https://github.com/RobotsOnDrugs/Moo.NoBlockInput/issues/9) if there is a specific program you would like to have tested or if you encounter issues with a specific program.
 |Software name|Status|Bitness|Process name to block|Notes|
 |:---|:---:|:---:|:---|:---|
-|AeroAdmin|:heavy_check_mark:|32|AeroAdmin.exe|Keyboard/mouse input blocking is not supported. Blocking SendInput is known to work.|
+|AeroAdmin|:heavy_check_mark:|32|AeroAdmin.exe|Blocking keyboard/mouse input is not supported. Blocking SendInput is known to work.|
 |Alpemix|:large_blue_circle:|32|Alpemix.exe|Input is still blocked with the privacy screen, but remote input can be blocked. However, the part of the screen that is shared can be limited, resulting in much annoyance for the scammer.|
 |AmmyyAdmin|:grey_question:|:grey_question:|:grey_question:||
 |AnyplaceControl|:grey_question:|:grey_question:|:grey_question:||
-|AnyViewer|:heavy_check_mark:|32|AVCore.exe|Keyboard/mouse input blocking is only available in the pro version and is not tested, but blocking it should work. Blocking SendInput is known to work.|
+|AnyViewer|:heavy_check_mark:|32|AVCore.exe|Blocking keyboard/mouse input is only available in the pro version and is not tested, but blocking it should work. Blocking SendInput is known to work.|
 |AweSun|:heavy_check_mark:|64|AweSun.exe||
 |AnyDesk|:heavy_check_mark:|32|AnyDesk.exe||
 |Chrome Remote Desktop|:grey_question:|:grey_question:|:grey_question:|Requires Google accounts on both sides and is rarely used by scammers.|
