@@ -28,7 +28,7 @@ Note: comment in [issue #9](https://github.com/RobotsOnDrugs/Moo.NoBlockInput/is
 |JumpDesktop|:grey_question:|:grey_question:|:grey_question:||
 |LiteManager|:grey_question:|:grey_question:|:grey_question:||
 |LogMeIn123|:grey_question:|:grey_question:|:grey_question:||
-|QuickAssist|:x:|64||Unlikely to be supported any time soon if at all. It uses Edge webview processes which are spawned with extra protection and cannot be hooked. See below for a workaround.|
+|QuickAssist|:x:|64|msedgewebview2.exe|Unlikely to be supported any time soon if at all. It uses Edge webview processes which are spawned with extra protection and cannot be hooked. See below for a workaround.|
 |Radmin|:grey_question:|:grey_question:|:grey_question:||
 |RemotePC|:grey_question:|:grey_question:|:grey_question:||
 |RemoteRipple|:grey_question:|:grey_question:|:grey_question:||
