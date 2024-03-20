@@ -6,7 +6,7 @@ Note: comment in [issue #9](https://github.com/RobotsOnDrugs/Moo.NoBlockInput/is
 |Alpemix|:large_blue_circle:|32|Input is still blocked with the privacy screen, but remote input can be blocked. However, the part of the screen that is shared can be limited, resulting in much annoyance for the scammer.|
 |AmmyyAdmin|:grey_question:|:grey_question:||
 |AnyplaceControl|:grey_question:|:grey_question:||
-|AnyViewer|:grey_question:|:grey_question:||
+|AnyViewer|:heavy_check_mark:|32|Input blocking is only available in the pro version and is not tested, but blocking it should work. Blocking SendInput is known to work.|
 |AweSun|:heavy_check_mark:|64||
 |AnyDesk|:heavy_check_mark:|32||
 |Chrome Remote Desktop|:grey_question:|:grey_question:|Requires Google accounts on both sides and is rarely used by scammers.|
