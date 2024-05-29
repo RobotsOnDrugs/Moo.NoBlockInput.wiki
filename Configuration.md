@@ -9,6 +9,16 @@ The hook state options will take effect immediately while the DLL is injected. C
 ## Locations
 - `HKEY_LOCAL_MACHINE\SOFTWARE\Moo\NoBlockInput` (64-bit injector/DLL)
 - `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Moo\NoBlockInput` (32-bit injector/DLL)
+
+Toggling the BlockInput and SendInput hooks via PowerShell at runtime:
+```powershell
+Set-ItemProperty HKLM:\SOFTWARE\Moo\NoBlockInput -Name BlockInputHookEnabled -Value 1
+Set-ItemProperty HKLM:\SOFTWARE\WOW6432Node\Moo\NoBlockInput -Name BlockInputHookEnabled -Value 1
+
+Set-ItemProperty HKLM:\SOFTWARE\Moo\NoBlockInput -Name SendInputHookEnabled -Value 1
+Set-ItemProperty HKLM:\SOFTWARE\WOW6432Node\Moo\NoBlockInput -Name SendInputHookEnabled -Value 1
+```
+
 ## Options
 | Configuration option | Registry value name/type | Default | Note |
 | :--- | :--- | :--- | :--- |
